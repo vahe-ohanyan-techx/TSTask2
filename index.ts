@@ -13,14 +13,14 @@ class Employee implements Person {
     this.age = age;
     this.email = email;
   }
-  dipslayInfo(): void {
+  displayInfo(): void {
     console.log(`${this.name}`);
     console.log(`${this.age}`);
     console.log(`${this.email}`);
   }
 }
 let x = new Employee("vahe", 21, "some@email");
-console.log(x.dipslayInfo());
+console.log(x.displayInfo());
 
 // TAsk2
 
